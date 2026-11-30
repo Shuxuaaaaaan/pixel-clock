@@ -1,0 +1,24 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# PlatformIO build artifacts, local Wi-Fi secrets & private telemetry logs
+.pio/
+firmware/include/secrets.h
+software/data/
+*.log
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Slicer temp / gcode files (optional large machine files)
+*.gcode
+*.gcode.3mf
